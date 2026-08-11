@@ -1,12 +1,12 @@
-# Python Flask Server Deployment on AWS EC2 using Jenkins
+# Python Flask Server Deployment on AWS EC2 
 
 # Project Introduction :-
 
-1. This project shows how to deploy a Python Flask web application on an AWS EC2 server using Jenkins CI/CD.
+1. This project shows how to deploy a Python Flask web application on an AWS EC2 server .
 
 2. The application is hosted on an EC2 instance and can be accessed publicly using the EC2 Public IP address on port 5000.
 
-3. This project helps in understanding cloud deployment, Python server setup, GitHub integration, and basic DevOps automation using Jenkins.
+3. This project helps in understanding cloud deployment, Python server setup, GitHub integration.
 
 # Architecture Flowchart
 
@@ -51,8 +51,6 @@ pythonapp/
 | Instance Type | t3.micro |
 | Operating System | Amazon Linux 2023 |
 | Runtime | Python 3.9 |
-| Framework | Flask |
-| CI/CD Tool | Jenkins |
 
 ---
 
@@ -282,9 +280,9 @@ python3 app.py
 
 # Author
 
-## Govardhan Madhav Gavhane
+## Aniket Ajay Mulik
 
-Electrical and Computer Engineering Student  
+Artifical intelligence and  machine learning 
 AWS & DevOps Learner
 
 ---
